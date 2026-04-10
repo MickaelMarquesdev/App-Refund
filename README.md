@@ -42,30 +42,6 @@ O objetivo é praticar conceitos de **Desenvolvimento Web**, principalmente mani
 
 ---
 
-## 💻 Como executar o projeto
-
-1. Clone o repositório:
-
-```bash
-git clone https://github.com/seu-usuario/seu-repositorio.git
-```
-
-2. Acesse a pasta do projeto:
-
-```bash
-cd seu-repositorio
-```
-
-3. Abra o arquivo:
-
-```bash
-index.html
-```
-
-Ou simplesmente dê dois cliques no arquivo HTML.
-
----
-
 ## 📂 Estrutura do projeto
 
 ```
@@ -89,22 +65,9 @@ Ou simplesmente dê dois cliques no arquivo HTML.
 
 ---
 
-## ⚠️ Possíveis melhorias
-
-* Persistência de dados (LocalStorage ou banco de dados)
-* Validação mais robusta dos inputs
-* Edição de despesas
-* Filtros por categoria
-* Integração com backend
-* Melhorias na acessibilidade
-
----
-
 ## 📸 Preview
 
 ![alt text](image-1.png)
-
----
 
 ---
 
